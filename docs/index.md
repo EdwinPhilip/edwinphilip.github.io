@@ -55,6 +55,17 @@ I hold **CKA** and **CKAD** certifications and have an academic background in **
 
 [Read my career story and selected projects →](/about)
 
+## AI Agents and Platform
+
+Projects that bring AI into engineering workflows, with an emphasis on useful evidence, bounded actions, and reliable operation.
+
+<a class="portfolio-project-card" href="/projects/kron">
+  <span class="portfolio-project-card__label">AI-assisted DevOps · Case study</span>
+  <strong>Kron — DevOps Agent</strong>
+  <span>A Slack-first assistant that explains Jenkins failures using build evidence and retrieves operational knowledge from Slack and GitHub.</span>
+  <span class="portfolio-project-card__cta">Read the Kron case study →</span>
+</a>
+
 ## What you'll find here
 
 This site is both a professional portfolio and a **public engineering knowledge base**. The guides are intentionally written for general learning, with diagrams, practical commands, failure scenarios, hands-on exercises and technical FAQs.

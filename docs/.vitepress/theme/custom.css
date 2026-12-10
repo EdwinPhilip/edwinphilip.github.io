@@ -91,3 +91,43 @@
     transition: none;
   }
 }
+
+/* Portfolio project cards follow the home page's feature card palette. */
+.vp-doc a.portfolio-project-card {
+  display: grid;
+  gap: 8px;
+  max-width: 680px;
+  padding: 20px 24px;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 12px;
+  background: var(--vp-c-bg-soft);
+  color: var(--vp-c-text-2);
+  text-decoration: none;
+  font-weight: 400;
+  line-height: 1.6;
+}
+
+.vp-doc a.portfolio-project-card:hover {
+  border-color: var(--vp-c-brand-1);
+  color: var(--vp-c-text-1);
+}
+
+.vp-doc a.portfolio-project-card:focus-visible {
+  outline: 2px solid var(--vp-c-brand-1);
+  outline-offset: 3px;
+}
+
+.portfolio-project-card strong {
+  color: var(--vp-c-text-1);
+  font-size: 1.2rem;
+}
+
+.portfolio-project-card__label,
+.portfolio-project-card__cta {
+  color: var(--vp-c-brand-1);
+  font-weight: 600;
+}
+
+.portfolio-project-card__label {
+  font-size: 0.85rem;
+}
