@@ -3,8 +3,8 @@ layout: home
 
 hero:
   name: Edwin Philip
-  text: Platform Engineering Leader & Hands-on Builder
-  tagline: I help engineering teams ship confidently by making cloud infrastructure more reliable, delivery workflows simpler, and developer tools more useful.
+  text: DevOps / Platform Lead Engineer
+  tagline: "Platform Engineering | Developer Experience | Reliability & Cloud Infrastructure"
   actions:
     - theme: brand
       text: My experience
@@ -31,7 +31,9 @@ Projects that bring AI into engineering workflows, with an emphasis on useful ev
 <a class="portfolio-project-card" href="/projects/kron">
   <span class="portfolio-project-card__label">AI-assisted DevOps · Case study</span>
   <strong>Kron: DevOps Agent</strong>
-  <span>A Slack-first assistant that explains Jenkins failures using build evidence and retrieves operational knowledge from Slack and GitHub.</span>
+  <span>A Python DevOps agent using Google ADK for tool orchestration and Portkey for model access. It combines live, read-only Jenkins triage with retrieval-augmented generation over indexed Slack and GitHub knowledge using Chroma.</span>
+  <span><b>2 evidence paths:</b> persistent knowledge retrieval and build-scoped log retrieval. <b>3 interfaces:</b> Slack, web, and CLI.</span>
+  <span><b>Outcome:</b> Shipped at HackerRank so engineers can investigate CI failures and find operational guidance without starting with a manual DevOps handoff.</span>
   <span class="portfolio-project-card__cta">Read the Kron case study →</span>
 </a>
 
