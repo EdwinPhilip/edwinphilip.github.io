@@ -1,9 +1,9 @@
 ---
-title: Kron — DevOps Agent
+title: "Kron: DevOps Agent"
 description: A case study on building a Slack-first DevOps assistant with Google ADK, Portkey, retrieval-augmented generation, and evidence-based Jenkins triage.
 ---
 
-# Kron — DevOps Agent
+# Kron: DevOps Agent
 
 **A Slack-first internal assistant for operational questions and CI failure investigation.**
 
