@@ -18,7 +18,7 @@ export default withMermaid(defineConfig({
     nav: [
       { text: 'Home', link: '/' },
       { text: 'Guides', link: '/guides/' },
-      { text: 'About me', link: '/about' }
+      { text: 'Experience', link: '/#experience', activeMatch: '/#experience$' }
     ],
     socialLinks: [
       { icon: 'github', link: 'https://github.com/EdwinPhilip', ariaLabel: 'GitHub profile' },

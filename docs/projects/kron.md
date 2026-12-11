@@ -1,9 +1,9 @@
 ---
-title: Kron — DevOps Agent
+title: "Kron: DevOps Agent"
 description: A case study on building a Slack-first DevOps assistant with Google ADK, Portkey, retrieval-augmented generation, and evidence-based Jenkins triage.
 ---
 
-# Kron — DevOps Agent
+# Kron: DevOps Agent
 
 **A Slack-first internal assistant for operational questions and CI failure investigation.**
 
@@ -118,4 +118,4 @@ Operational telemetry and answer quality answer different questions. A successfu
 - **Use predictable code for predictable work.** Status lookup, stage selection, log limits, retry budgets, and authorization belong in the system. Use the model where it helps most: interpreting evidence and explaining uncertainty.
 - **Make boundaries explicit before broadening capabilities.** A tool that reads information and a tool that changes something have different failure modes. Their access, review, and retry policies should reflect that.
 
-[Back to AI Agents and Platform](/#ai-agents-and-platform) · [About my platform engineering work](/about)
+[Back to AI Agents and Platform](/#ai-agents-and-platform) · [My platform engineering experience](/#experience)

@@ -131,3 +131,46 @@
 .portfolio-project-card__label {
   font-size: 0.85rem;
 }
+
+/* The overview tiles sit below the portfolio introduction and outcomes. */
+.portfolio-overview-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin: 20px 0 24px;
+}
+
+.portfolio-overview-tile {
+  padding: 20px;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 12px;
+  background: var(--vp-c-bg-soft);
+}
+
+.portfolio-overview-tile__icon {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 8px;
+  background: var(--vp-c-default-soft);
+  font-size: 22px;
+}
+
+.vp-doc .portfolio-overview-tile h3 {
+  margin: 12px 0 6px;
+  font-size: 1rem;
+}
+
+.vp-doc .portfolio-overview-tile p {
+  margin: 0;
+  color: var(--vp-c-text-2);
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+@media (max-width: 560px) {
+  .portfolio-overview-grid {
+    grid-template-columns: 1fr;
+  }
+}
