@@ -54,4 +54,4 @@ Ten in-depth chapters on Jenkins controller/agent architecture, Declarative and 
 
 Modules 1–11 cover networking, Linux, Kubernetes, infrastructure as code, cloud platforms, reliability, platform engineering, automation, responsible AI-assisted development and reliable Jenkins CI infrastructure.
 
-[About the author](/about)
+[About the author](/#experience)
