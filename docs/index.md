@@ -4,7 +4,7 @@ layout: home
 hero:
   name: Edwin Philip
   text: DevOps / Platform Lead Engineer
-  tagline: "Platform Engineering | Developer Experience | Reliability & Cloud Infrastructure"
+  tagline: "I lead a DevOps team at HackerRank and bring 8+ years of hands-on experience across AWS, Kubernetes, Terraform, GitOps, and CI/CD. I build self-service platforms and AI-assisted tools that help teams ship safely and troubleshoot production."
   actions:
     - theme: brand
       text: My experience
@@ -36,16 +36,6 @@ Projects that bring AI into engineering workflows, with an emphasis on useful ev
   <span><b>Outcome:</b> Shipped at HackerRank so engineers can investigate CI failures and find operational guidance without starting with a manual DevOps handoff.</span>
   <span class="portfolio-project-card__cta">Read the Kron case study →</span>
 </a>
-
-## Selected outcomes
-
-| Area | Impact |
-| --- | --- |
-| Faster engineering feedback | Helped reduce a Rails build-and-deployment workflow from approximately **45 minutes to 15 minutes** |
-| Cloud platform operations | Worked across an estate of **15+ production and non-production Kubernetes clusters** |
-| Developer self-service | Built reusable infrastructure, delivery and development-environment patterns |
-| Operational knowledge | Designed and shipped **Kron**, an AI-assisted internal DevOps support platform |
-| Team leadership | Lead and mentor a **five-engineer DevOps team**, remaining hands-on in design and operations |
 
 ## Experience
 
