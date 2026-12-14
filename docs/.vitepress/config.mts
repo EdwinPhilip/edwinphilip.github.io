@@ -25,6 +25,21 @@ export default withMermaid(defineConfig({
       { icon: 'linkedin', link: 'https://www.linkedin.com/in/edwin-philip-sudo/', ariaLabel: 'LinkedIn profile' }
     ],
     sidebar: {
+      '/projects/launchpad': [
+        { text: 'Launchpad', items: [
+          { text: 'Overview', link: '/projects/launchpad' },
+          { text: 'Architecture', link: '/projects/launchpad/architecture' },
+          { text: 'Project features', link: '/projects/launchpad/features' },
+          { text: 'Delivery profiles', link: '/projects/launchpad/delivery-profiles' },
+        ] },
+        { text: 'Onboarding journey', items: [
+          { text: 'Start an onboarding', link: '/projects/launchpad/journey/start-an-onboarding' },
+          { text: 'Follow your project', link: '/projects/launchpad/journey/follow-your-project' },
+          { text: 'Discover and clarify', link: '/projects/launchpad/journey/discover-and-clarify' },
+          { text: 'Review and approve the plan', link: '/projects/launchpad/journey/review-and-approve' },
+          { text: 'Build and deliver', link: '/projects/launchpad/journey/build-and-deliver' },
+        ] },
+      ],
       '/guides/': [
         { text: 'Getting Started', collapsed: false, items: [
           { text: 'Knowledge Base', link: '/guides/' }

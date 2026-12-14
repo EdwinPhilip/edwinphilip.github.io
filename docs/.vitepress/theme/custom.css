@@ -93,18 +93,43 @@
 }
 
 /* Portfolio project cards follow the home page's feature card palette. */
-.vp-doc a.portfolio-project-card {
+.portfolio-project-grid {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 16px;
+}
+
+@media (min-width: 640px) {
+  .portfolio-project-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 960px) {
+  .portfolio-project-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1280px) {
+  .portfolio-project-grid:has(> .portfolio-project-card:nth-child(4)) {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+.vp-doc .portfolio-project-card {
+  display: flex;
+  flex-direction: column;
   gap: 8px;
-  max-width: 680px;
-  padding: 20px 24px;
+  padding: 16px;
   border: 1px solid var(--vp-c-divider);
   border-radius: 12px;
   background: var(--vp-c-bg-soft);
   color: var(--vp-c-text-2);
   text-decoration: none;
   font-weight: 400;
-  line-height: 1.6;
+  font-size: 0.9375rem;
+  line-height: 1.55;
 }
 
 .vp-doc a.portfolio-project-card:hover {
@@ -117,9 +142,16 @@
   outline-offset: 3px;
 }
 
-.portfolio-project-card strong {
+.vp-doc .portfolio-project-card h3 {
+  margin: 0;
   color: var(--vp-c-text-1);
-  font-size: 1.2rem;
+  font-size: 1.125rem;
+  line-height: 1.3;
+}
+
+.vp-doc .portfolio-project-card p {
+  margin: 0;
+  line-height: inherit;
 }
 
 .portfolio-project-card__label,
@@ -130,6 +162,10 @@
 
 .portfolio-project-card__label {
   font-size: 0.85rem;
+}
+
+.portfolio-project-card__cta {
+  margin-top: auto;
 }
 
 /* The overview tiles sit below the portfolio introduction and outcomes. */
