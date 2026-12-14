@@ -35,11 +35,12 @@ Projects that bring AI into engineering workflows, with an emphasis on useful ev
     <p>A DevOps agent that helps HackerRank engineers investigate Jenkins failures and find operational guidance.</p>
     <span class="portfolio-project-card__cta">Read the Kron case study →</span>
   </a>
-  <article class="portfolio-project-card">
-    <span class="portfolio-project-card__label">Internal developer platform</span>
+  <a class="portfolio-project-card" href="/projects/launchpad">
+    <span class="portfolio-project-card__label">Internal developer platform · Case study</span>
     <h3>Launchpad - Agentic IDP</h3>
     <p>An internal platform that uses AI to help teams onboard applications and prepare delivery changes for review. I contributed to its engineering and documentation.</p>
-  </article>
+    <span class="portfolio-project-card__cta">Read the Launchpad case study →</span>
+  </a>
 </div>
 
 ## Experience
