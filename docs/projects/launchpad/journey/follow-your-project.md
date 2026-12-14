@@ -7,7 +7,7 @@ description: How to follow onboarding progress, resume work, and resolve common 
 
 ## Read the current stage
 
-An onboarding can span several work sessions and involve people who never participated in the original conversation. I worked on surfacing progress in the catalog so a teammate can tell whether to return to discovery, review a plan, inspect a pull request, or follow up on deployment.
+An onboarding can span several work sessions and involve people who never participated in the original conversation. I built the catalog to show when a teammate needs to return to discovery, review a plan, inspect a pull request, or follow up on deployment.
 
 | What the catalog shows | What the team can act on |
 | --- | --- |

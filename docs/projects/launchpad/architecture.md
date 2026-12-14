@@ -5,17 +5,9 @@ description: How the project portal, agent workspace, and existing delivery syst
 
 # Launchpad architecture
 
-```mermaid
-flowchart TD
-    accTitle: Launchpad public architecture overview
-    accDescr: The project portal presents project progress and approvals. An agent workspace reads the application repository and prepares approved changes for code review. Existing delivery systems report status to the portal.
-    T["Application team"] --> P["Project portal"]
-    P --> S["Project records"]
-    P --> W["Agent workspace"]
-    W --> R["Application repository"]
-    R --> D["CI and deployment"]
-    D -.->|"Delivery status"| P
-```
+[![Launchpad control plane. The project portal manages intake, project records, approvals, and workspace sessions. The isolated workspace prepares approved changes in the application repository, and existing delivery systems report status back to the portal.](/projects/launchpad/launchpad-control-plane.png)](/projects/launchpad/launchpad-control-plane.png)
+
+*Public rendering of the Launchpad control-plane architecture. Select the diagram to open it at full size.*
 
 ## Project records and the working session
 

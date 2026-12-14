@@ -9,9 +9,9 @@ description: A case study on evidence-based application onboarding, versioned pl
 
 Application onboarding involves understanding how a service runs, deciding what it needs from the platform, and translating those decisions into repository changes. Some answers already live in code and deployment configuration. Others, such as which environment to onboard first, depend on what the team wants to accomplish. Launchpad brings that information together in a reviewable delivery plan and prepares a pull request once the plan is approved.
 
-## My contributions
+## My role
 
-I contributed to Launchpad’s engineering and documentation at HackerRank. I worked on the project catalog so teams could see the current onboarding stage, follow the resulting pull request, and distinguish a merged change from a confirmed deployment. I also contributed the documentation site and wrote guides for following a project, steering discovery, reviewing a plan, and checking delivery progress.
+I owned Launchpad at HackerRank as its sole engineer, from product design and system architecture through implementation. I built the onboarding flow, the plan review and approval workflow, and the project catalog that tracks work from discovery through deployment. I also built the documentation site and wrote the onboarding guides.
 
 ## From repository to delivery
 
