@@ -15,7 +15,7 @@ I contributed to Launchpad’s engineering and documentation at HackerRank. I wo
 
 ## From repository to delivery
 
-The project view gives the team a place to find an onboarding and see what needs attention. The working conversation is where the team can inspect the agent’s findings and steer its work. The published plan records the proposal reviewers evaluate. The pull request shows the changes that would actually land in the application repository.
+The team works through a draft and formal review before Launchpad prepares a pull request. The published plan records what reviewers agreed to, and the pull request shows what would land in the application repository.
 
 ```mermaid
 flowchart TD
@@ -52,6 +52,36 @@ Reviewers approve a specific version before implementation begins. If the scope 
 ### Implementation ends in a reviewable change
 
 Once the required approvals are in place, Launchpad prepares changes in the application repository, runs the relevant checks, and opens a pull request. The team can compare the diff and check results with the approved plan, ask for revisions, and merge through its usual process. A missed requirement can surface during implementation too. If it changes the approved scope, the team can revisit the plan before moving forward.
+
+## Architecture at a glance
+
+```mermaid
+flowchart TD
+    accTitle: Launchpad public architecture overview
+    accDescr: The project portal presents project progress and approvals. An agent workspace reads the application repository and prepares approved changes for code review. Existing delivery systems report status to the portal.
+    T["Application team"] --> P["Project portal"]
+    P --> S["Project records"]
+    P --> W["Agent workspace"]
+    W --> R["Application repository"]
+    R --> D["CI and deployment"]
+    D -.->|"Delivery status"| P
+```
+
+### Project records and the working session
+
+The portal coordinates the onboarding around a project attached to an application repository and an owning team. It records milestones such as plan publication and approvals so the owner, reviewers, and collaborators can return to the same project and see where it stands. That shared view makes it possible for a reviewer to pick up a published plan without reconstructing the agent conversation.
+
+The agent does its work in an isolated workspace. That is where it inspects the repository, drafts the plan, and prepares approved changes. The workspace session can be replaced when it expires, while the saved conversation and project milestones let the team resume the onboarding. For example, a team that pauses after publishing a plan can come back to that plan and its review status even if the original working session has ended.
+
+### Setting up an onboarding
+
+1. **Identify the team and repository.** Choose the application repository and confirm that Launchpad can read it. That repository supplies the evidence for discovery and is where approved changes will be proposed.
+2. **Describe the intended outcome.** Explain what the application does, who uses it, and what this onboarding should deliver. Mention any constraints that change the scope, such as starting with one environment or preserving an existing schedule.
+3. **Start discovery.** Launchpad creates the project and prepares the workspace. The team can follow the findings as the agent examines the repository, then correct assumptions or review the draft when it is ready.
+
+### Handoff to the existing delivery process
+
+The approved plan sets the scope for the agent’s work. The resulting pull request gives the application team the diff, check results, and a place to resolve feedback. The team uses its existing merge and deployment processes, and Launchpad follows the status those systems report. This keeps the project view useful through rollout while preserving the team’s familiar review and delivery steps.
 
 ## How the catalog shows progress
 
