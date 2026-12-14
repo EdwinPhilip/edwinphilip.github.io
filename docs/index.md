@@ -28,14 +28,19 @@ My work sits at the intersection of **developer experience, reliability and plat
 
 Projects that bring AI into engineering workflows, with an emphasis on useful evidence, bounded actions, and reliable operation.
 
-<a class="portfolio-project-card" href="/projects/kron">
-  <span class="portfolio-project-card__label">AI-assisted DevOps · Case study</span>
-  <strong>Kron: DevOps Agent</strong>
-  <span>A Python DevOps agent using Google ADK for tool orchestration and Portkey for model access. It combines live, read-only Jenkins triage with retrieval-augmented generation over indexed Slack and GitHub knowledge using Chroma.</span>
-  <span><b>2 evidence paths:</b> persistent knowledge retrieval and build-scoped log retrieval. <b>3 interfaces:</b> Slack, web, and CLI.</span>
-  <span><b>Outcome:</b> Shipped at HackerRank so engineers can investigate CI failures and find operational guidance without starting with a manual DevOps handoff.</span>
-  <span class="portfolio-project-card__cta">Read the Kron case study →</span>
-</a>
+<div class="portfolio-project-grid">
+  <a class="portfolio-project-card" href="/projects/kron">
+    <span class="portfolio-project-card__label">AI-assisted DevOps · Case study</span>
+    <h3>Kron: DevOps Agent</h3>
+    <p>A DevOps agent that helps HackerRank engineers investigate Jenkins failures and find operational guidance.</p>
+    <span class="portfolio-project-card__cta">Read the Kron case study →</span>
+  </a>
+  <article class="portfolio-project-card">
+    <span class="portfolio-project-card__label">Internal developer platform</span>
+    <h3>Launchpad - Agentic IDP</h3>
+    <p>An internal platform that uses AI to help teams onboard applications and prepare delivery changes for review. I contributed to its engineering and documentation.</p>
+  </article>
+</div>
 
 ## Experience
 
@@ -50,7 +55,7 @@ I lead platform engineering priorities and mentor engineers while remaining invo
 - **[Kron](/projects/kron), internal DevOps assistant:** Designed and delivered an AI-assisted internal support platform that helps engineers access operational knowledge and context.
 - **Developer productivity:** Improved reusable delivery and workload-identity patterns, while helping teams adopt safer release workflows.
 - **Production resilience:** Worked on cloud networking remediation, autoscaling behavior, observability and recovery validation.
-- **Platform innovation:** Explored faster container-build approaches through a **BuildKit/Harbor caching proof of concept**, and designed **Agent Launchpad**, an **in-progress** agent-assisted developer platform. These are presented as exploration and ongoing development, not company-wide shipped products.
+- **Platform innovation:** Explored faster container builds through a **BuildKit/Harbor caching proof of concept**.
 
 ### HackerRank: Senior DevOps Engineer
 **February 2021 – February 2025**
