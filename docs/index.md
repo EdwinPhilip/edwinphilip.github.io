@@ -48,7 +48,7 @@ Projects that bring AI into engineering workflows, with an emphasis on useful ev
 ### HackerRank: Lead DevOps Engineer
 **February 2025 – Present**
 
-I lead platform engineering priorities and mentor engineers while remaining involved in architecture, production reliability and implementation. My work covers cloud infrastructure, deployment systems, internal developer tooling, operational standards and infrastructure governance.
+I lead platform engineering priorities and mentor engineers while remaining involved in architecture, production reliability and implementation. My work covers cloud infrastructure, deployment systems, internal developer tooling, operational standards and infrastructure governance. I built a self-service workflow that gives on-call engineers time-limited cloud access.
 
 **Selected contributions**
 
